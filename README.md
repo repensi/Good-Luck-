@@ -3,6 +3,8 @@ Good Luck! is a roblox plates game made by me
 
 LINKS HERE!
 
+https://www.youtube.com/watch?v=w9t44bjdSYM
+
 https://www.roblox.com/games/start?launchData=1695249967_18&placeId=5846386835 
 
 https://discord.com/channels/645632117455323136/1533916829980950608
